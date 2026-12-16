@@ -30,10 +30,11 @@ What the user likes and dislikes for this product, in their words. These belong 
 
 Likes:
 
-- (none yet)
+- Posts that make him think "Wow, i wish i thought of that"; AI-native work, "as thats the future" (2026-12-16). Examples he sent are listed in `evidence/measurements/2026-12-16-taste-test-2/README.md`.
 
 Dislikes:
 
+- Ideas tied to a tool he expects to matter less by 2027-2028, such as Figma. Not a ban: "Its still a crucial part of everyones workflow its just, based on trends, i dont see it being particularly relevant in 2027-2028" (2026-12-16)
 - "generic, oversaturated product ideas with little evidence of actual demand" (2026-12-16)
 
 ---

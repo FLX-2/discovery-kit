@@ -9,7 +9,7 @@ Bob, a product and design engineer, struggles to find problems worth building, a
 
 The first framing bet that what he lacked was evidence of demand, and scouted complaints from public forums. Taste test 1 (2026-12-16, `evidence/measurements/2026-12-16-taste-test/`) answered it: ten bets, five scouted and five brainstormed, and he took none: "dont really love any of them. they dont particularly stand out to me". His reason: what stands out are LinkedIn posts that make him think "Wow, i wish i thought of that"; he is "heavily invested in ai as thats the future" and "wouldnt want to invest my time in something that will very soon be obsolete. Figma, for exmaple, is not here to stay."
 
-So the gap is not demand evidence. (guess) It is a steady view of what has only just become possible, and a filter for ideas that will still matter in two years. Complaints look backward: people complain about today's tools, and six of the ten bets were built on Figma.
+So the gap is not demand evidence. (guess) It is a steady view of what has only just become possible, and a filter for ideas that will still matter in two years. Complaints look backward: people complain about today's tools, and six of the ten bets were built on Figma, a tool he sees as still central today but less relevant by 2027-2028.
 
 ## Who it is for
 
@@ -28,7 +28,7 @@ Already doing a near job: AI news digests and launch feeds (newsletters, Product
 That an idea which earns "wish I'd thought of that" can be produced to order at all. Taste test 1 showed that neither scouting nor a brainstorm did it from his portfolio alone.
 
 Cheapest test: taste test 2. Bob sends three to five LinkedIn posts that gave him that reaction. Claude names what they share, then writes five bets the new way, each with its "why now" (the dated capability) and its "why it lasts" (what improves it as models improve). Bob takes any, or none, into the Product Kit. Costs him about 15 minutes. Proves the new framing can hit once; does not prove a weekly run keeps hitting.
-Result: Untested. Waiting on the posts.
+Result: run 2026-12-16 from six posts Bob sent; five bets in `evidence/measurements/2026-12-16-taste-test-2/`. Waiting on his picks.
 
 Runner-up: that "gets better as models get better" can be judged before building. If it cannot, the durability filter is decoration. Accepted for now; each bet must state its argument in one line, so Bob can reject a weak one.
 
@@ -54,7 +54,7 @@ One sentence: once a week Bob gets a pull request with up to three bets, each pa
 ## Out
 
 - Mining complaints as the main source. Kept only to find people to test with once a bet is taken.
-- Bets built on a tool Bob expects to fade (Figma today). The profile names these; he can add more.
+- Bets that only make sense inside a tool Bob expects to matter less by 2027-2028. Figma is still in everyone's workflow and is not banned; it is a time-horizon test ("based on trends, i dont see it being particularly relevant in 2027-2028", 2026-12-16).
 - Concepts, flows or screens. The Product Kit does that from the brief.
 - A web app or dashboard, until a bet lands. Likely the second slice, and where the case study's design work will show.
 - Reading LinkedIn or any source against its terms.
