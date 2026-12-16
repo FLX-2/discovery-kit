@@ -40,6 +40,15 @@ Dislikes:
 
 <entries start here, newest first>
 
+## 2026-12-16: The scout gets its own environment that reads five public APIs directly
+
+Area: architecture
+Compared: (a) a dedicated "Discovery Kit" environment allowing a short list of source hosts, so quotes come from raw text; (b) keep the built-in environment and accept WebFetch's summarized quotes
+Chosen: (a). Bob, 2026-12-16 21:13Z, on the recommendation: "go with all your recomendations and continue". Hosts: hn.algolia.com, hacker-news.firebaseio.com (Hacker News), dev.to (Forem API), mastodon.social, public.api.bsky.app (Bluesky). Personal scope, package registries and MCP servers allowed, no variables, no secrets, no setup script.
+Rejected: (b) breaks the rule that evidence is quoted, not paraphrased. Left out of (a): reddit.com (bans commercial API use; WebFetch refuses it), api.stackexchange.com (WebFetch refuses it; its owner restricts data use by AI providers, and its API terms were not read), forum.figma.com (terms not found), lobste.rs (robots.txt disallows).
+Evidence: `evidence/measurements/2026-12-16-scheduled-run-spike.md`. Terms read 2026-12-16 through WebFetch (summaries): mastodon.social terms of service say "Anyone, or any computer, might access your Content via RSS aggregators and readers"; Bluesky's developer guidelines ban bulk actions that notify users and require deleting content when a user asks; the HN Search API page states no terms.
+Follow-up: the project still runs on the built-in environment until Bob selects "Discovery Kit" in Project settings, under Cloud environment. Then one more one-shot run measures raw reach from it. The evidence ledger must remove a quote when its author deletes it or asks (Bluesky guideline).
+
 ## 2026-12-16: The spike ran once in the project's own locked-down environment, not the unrestricted Default one
 
 Area: architecture
