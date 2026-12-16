@@ -34,8 +34,8 @@ Patterns across the work (Claude's reading; taste test 1 suggests it steered too
 ## What stands out to him
 
 - "sometimes ill see posts on linkedin and think 'Wow, i wish i thought of that', im heavily invested in ai as thats the future. i wouldnt want to invest my time in something that will very soon be obsolete. Figma, for exmaple, is not here to stay." (2026-12-16)
-- So: AI-native work, betting on where building is going, with the "I wish I'd thought of that" reaction. Not fixes for today's tools.
+- So: AI-native work, betting on where building is going, with the "I wish I'd thought of that" reaction. Not fixes for today's tools. Figma is fine as part of a bet if the bet still matters in 2027-2028.
 
 ## Turned down
 
-- 2026-12-16, all ten bets of taste test 1: "dont really love any of them. they dont particularly stand out to me". Six of the ten were Figma plugins or built on Figma ("Figma, for exmaple, is not here to stay").
+- 2026-12-16, all ten bets of taste test 1: "dont really love any of them. they dont particularly stand out to me". Six of the ten were Figma plugins or built on Figma. Figma is not ruled out: the test is whether a bet will still matter in 2027-2028. "I didnt mean to completely ditch the idea of figma by the way. Its still a crucial part of everyones workflow its just, based on trends, i dont see it being particularly relevant in 2027-2028" (2026-12-16)

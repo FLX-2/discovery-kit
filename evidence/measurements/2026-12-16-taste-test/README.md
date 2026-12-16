@@ -55,3 +55,5 @@ What this does to the brief (Claude's reading, for the brief's own thread to set
 - The brief bet that evidence of demand and reachable people were what Bob's search lacked. His reason is different: novelty and staying power.
 - Mining complaints looks backward. People complain about today's tools, so a pain scout is pulled toward the tools Bob expects to vanish. Six of the ten bets were Figma-based, and five of those six came from the scout.
 - A scout that fits him would look forward: what has just become possible with AI, and the ideas that drew the "wish I'd thought of that" reaction, rather than complaint threads.
+
+Clarified by Bob, 22:15 UTC: "I didnt mean to completely ditch the idea of figma by the way. Its still a crucial part of everyones workflow its just, based on trends, i dont see it being particularly relevant in 2027-2028". The filter is relevance in 2027-2028, not "no Figma".

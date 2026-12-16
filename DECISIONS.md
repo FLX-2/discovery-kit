@@ -36,6 +36,7 @@ Dislikes:
 
 - "generic, oversaturated product ideas with little evidence of actual demand" (2026-12-16)
 - Building on tools that may not last: "i wouldnt want to invest my time in something that will very soon be obsolete. Figma, for exmaple, is not here to stay." (2026-12-16)
+- Clarified the same day: Figma is not banned. "Its still a crucial part of everyones workflow its just, based on trends, i dont see it being particularly relevant in 2027-2028" (2026-12-16)
 
 ---
 
