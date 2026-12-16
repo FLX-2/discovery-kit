@@ -24,6 +24,14 @@ Missed: framing-a-bet's step 2 asks for one time the problem happened. Here the 
 Too much: nothing.
 Asked for: nothing.
 
+## 2026-12-16: Test whether scouted bets beat a brainstorm
+
+Repeated: nothing.
+Generic: the brainstorm arm proposed the Discovery Kit itself ("Problem Ledger"), which shows how directly the profile steers a plain brainstorm. Two of the five scouted bets sit in the same design-to-code drift cluster as a dozen tool vendors on the Figma forum; the scout has to grade crowding, not only count people.
+Missed: the cloud network refuses forum.figma.com and nearly every community site, but the server-side page fetcher reads them, as a model's reading, not raw text. Exact quotes can't be checked from here. The portfolio, refused to curl, reads through the Vercel connector.
+Too much: nothing yet.
+Asked for: nothing; Bob was away.
+
 ## 2026-12-16: Frame the bet
 
 Repeated: nothing.
