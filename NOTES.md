@@ -16,6 +16,14 @@ Asked for: <what the owner had to ask for that the kit should have offered>
 
 <entries start here, newest first>
 
+## 2026-12-16: Measure a scheduled scouting run
+
+Repeated: nothing.
+Generic: the run's evidence came out as Figma grumbling on Hacker News, the obvious complaint anyone would guess. Thin reach produces generic findings; it is a source problem, not a prompt problem.
+Missed: a scheduled run in a project opens its own thread and reports there, so the coordinator took it for another session's work and nearly had it duplicated. The plan meter is account-wide and rounded to 0.01, so one run's cost cannot be read from it; the session's token record can.
+Too much: nothing.
+Asked for: nothing new; Bob's temporary waiver still applied.
+
 ## 2026-12-16: Frame the bet
 
 Repeated: nothing.

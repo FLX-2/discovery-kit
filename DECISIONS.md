@@ -40,6 +40,15 @@ Dislikes:
 
 <entries start here, newest first>
 
+## 2026-12-16: The spike ran once in the project's own locked-down environment, not the unrestricted Default one
+
+Area: architecture
+Compared: (a) the project's built-in environment (network limited to package registries and GitHub); (b) the account's "Default" environment (unrestricted network, holds secrets for other projects); (c) a new environment allowing a few source hosts
+Chosen: (a), on Bob's temporary go-ahead ("temporarily auto approve all decisions right now"). It is what a weekly run in this project gets today, and a run that reads untrusted web pages should not sit next to unrelated deploy and database tokens.
+Rejected: (b) would have measured reach that the real run should never have, with secrets exposed to whatever the pages say. (c) needs Bob to approve a prompt, and he is away.
+Evidence: `evidence/measurements/2026-12-16-scheduled-run-spike.md`
+Follow-up: the spike showed raw text reaches only GitHub here, and WebFetch's summaries cannot be quoted verbatim. Next choice for Bob: approve a dedicated "Discovery Kit" environment allowing a short list of sources whose terms permit it (candidates the run could read through WebFetch: hn.algolia.com, dev.to, mastodon.social), or accept summarized evidence and drop the verbatim rule. Recommendation: the dedicated environment, because verbatim quotes are what the brief says this product owns. The one-shot scheduled task is disabled and nothing recurring exists.
+
 ## 2026-12-16: The brief is accepted for now, on Bob's temporary go-ahead
 
 Area: scope
