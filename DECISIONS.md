@@ -41,6 +41,15 @@ Dislikes:
 
 <entries start here, newest first>
 
+## 2026-12-16: The scout reads AI release feeds, with Hacker News for reactions
+
+Area: data
+Compared: (a) keep the environment's complaint sources (Hacker News, dev.to, Mastodon, Bluesky); (b) add primary release feeds (OpenAI news, Google's AI blog, Anthropic news, Simon Willison's log, Hugging Face papers and blog) and keep Hacker News for who noticed and what they said; (c) read launches through WebFetch or web search with no change to the environment
+Chosen: (b). The bet now rests on dated capability shifts, which the labs and builders publish themselves; forums describe today's pain. Bob approved the four new hosts on the environment's approval card, 2026-12-16 23:30 UTC. Each answered 200 with curl and its robots.txt allows the path.
+Rejected: (a), because none of those hosts says what shipped. (c), because WebFetch in this environment reaches only allowed hosts (refused simonwillison.net and openai.com, 2026-12-16) and returns a summary, so a quote through it is not exact; web search returns titles only.
+Evidence: `scout/sources.md`; the first run, `evidence/measurements/2026-12-16-first-scout-run.md` and `scout/weeks/2026-12-16/`
+Follow-up: dev.to, Mastodon and Bluesky stay allowed, unused, for finding people to test with once a bet is taken. GitHub changelogs are listed but the first run did not read them. Runs stay one-off scheduled tasks until Bob asks for a weekly schedule; one run cost $2.84 at list price and did not move the 7-day meter by 0.01.
+
 ## 2026-12-16: Bet A, Narrated hands, is handed off as a draft brief
 
 Area: scope
