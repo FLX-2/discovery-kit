@@ -28,7 +28,7 @@ Already doing a near job: AI news digests and launch feeds (newsletters, Product
 That an idea which earns "wish I'd thought of that" can be produced to order at all. Taste test 1 showed that neither scouting nor a brainstorm did it from his portfolio alone.
 
 Cheapest test: taste test 2. Bob sends three to five LinkedIn posts that gave him that reaction. Claude names what they share, then writes five bets the new way, each with its "why now" (the dated capability) and its "why it lasts" (what improves it as models improve). Bob takes any, or none, into the Product Kit. Costs him about 15 minutes. Proves the new framing can hit once; does not prove a weekly run keeps hitting.
-Result: run 2026-12-16 from six posts Bob sent; five bets in `evidence/measurements/2026-12-16-taste-test-2/`. Bob, 2026-12-16: "\"A\" actually seems kind of cool" (Narrated hands, an overlay that makes a computer-use agent's work legible). One of five drew interest; none taken into the Product Kit yet.
+Result: run 2026-12-16 from six posts Bob sent; five bets in `evidence/measurements/2026-12-16-taste-test-2/`. Bob, 2026-12-16: "\"A\" actually seems kind of cool" (Narrated hands, an overlay that makes a computer-use agent's work legible). Bob took it into the Product Kit by merging its brief (FLX-2/narrated-hands pull request 1, 2026-12-16 23:27 UTC). Passed, once: the new framing can hit; a weekly run keeping it up is untested.
 
 Runner-up: that "gets better as models get better" can be judged before building. If it cannot, the durability filter is decoration. Accepted for now; each bet must state its argument in one line, so Bob can reject a weak one.
 
@@ -38,7 +38,7 @@ Third: the scout cannot read LinkedIn (no permitted access), so the posts he rea
 
 | Measure | Now | Target | Read on |
 | --- | --- | --- | --- |
-| Bets Bob takes into the Product Kit, out of bets shown | 0 of 10 (taste test 1, old framing); 0 of 5 taken, 1 of 5 drew interest (taste test 2) | | Six weeks after the first weekly run |
+| Bets Bob takes into the Product Kit, out of bets shown | 0 of 10 (taste test 1, old framing); 1 of 5 taken (taste test 2, 2026-12-16) | | Six weeks after the first weekly run |
 
 Leave a cell empty until it is measured. Never fill one with an estimate.
 

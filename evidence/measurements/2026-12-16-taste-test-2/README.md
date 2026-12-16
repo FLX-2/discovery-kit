@@ -1,7 +1,7 @@
 # Taste test 2: five bets made the new way
 
 Tests the riskiest assumption in `BRIEF.md` (second framing): that an idea which earns "wish I'd thought of that" can be produced to order.
-Run 2026-12-16. Pass: Bob takes at least one bet into the Product Kit. Result (2026-12-16, 23:19 UTC): one of five drew interest. Bob: "\"A\" actually seems kind of cool". Not yet taken into the Product Kit, so the pass line is not met yet; it is the first bet from either test he responded to at all.
+Run 2026-12-16. Pass: Bob takes at least one bet into the Product Kit. Result (2026-12-16, 23:19 UTC): one of five drew interest. Bob: "\"A\" actually seems kind of cool". Handed off as a draft brief on his choice, and accepted when he merged FLX-2/narrated-hands pull request 1 (2026-12-16 23:27 UTC). Pass line met: 1 of 5 taken. Bob's scope for it: testing the Discovery Kit only, not a product in this project.
 
 No control arm this time. Both arms of test 1 missed, so the question is whether the new way can hit at all, not whether it beats a brainstorm.
 
