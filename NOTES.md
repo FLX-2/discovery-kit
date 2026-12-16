@@ -16,6 +16,14 @@ Asked for: <what the owner had to ask for that the kit should have offered>
 
 <entries start here, newest first>
 
+## 2026-12-16: Run the first weekly scout
+
+Repeated: nothing.
+Generic: of 11 candidates, 4 were cut because the platform already ships them (Google's own launch post offers "pressure-test a rough pitch" and live screen feedback) or someone built them; interview practice came up again, the crowded kind Bob turned down. The run's own filter caught them.
+Missed: the run's first three Hacker News searches used a date a year too early; it noticed and said so. Both kept bets mark their problem section as a guess: nothing in this run's sources shows a person with the problem, only people reacting to the capability.
+Too much: nothing yet. 361 s and 27 requests.
+Asked for: nothing. The environment change was approved on a card without a message.
+
 ## 2026-12-16: Reframe the bet after taste test 1
 
 Repeated: nothing.
