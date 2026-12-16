@@ -40,6 +40,33 @@ Dislikes:
 
 <entries start here, newest first>
 
+## 2026-12-16: The taste test reads its result by a rule fixed before any rating
+
+Area: scope
+Compared: (a) reading the ratings by feel once they arrive; (b) a rule written down now
+Chosen: (b). Scout ahead if scouted bets get more "into the Product Kit" picks and a higher mean; behind or level if the brainstorm matches or beats them on both; mixed otherwise, decided from Bob's reasons. Also read without "Problem Ledger", the brainstorm bet that is the Discovery Kit itself. Made by Claude under Bob's temporary go-ahead ("temporarily auto approve all decisions right now").
+Rejected: (a), because with five bets a side any gap can be talked into a win after the fact.
+Evidence: `evidence/measurements/2026-12-16-taste-test/README.md`
+Follow-up: Bob can change the rule before he rates, not after.
+
+## 2026-12-16: The brainstorm arm is a fresh session with no tools; evidence is shown only after rating
+
+Area: scope
+Compared: (a) Claude writes both arms itself; (b) a fresh Claude session with no tools writes the brainstorm arm from the same profile, word for word; and for blinding, (c) cards with their evidence attached, (d) cards alone first, evidence revealed after
+Chosen: (b) and (d). (b) keeps the scouting Claude had already done out of the control arm. (d) makes the first rating blind, and an optional second rating after the evidence shows whether evidence itself sways Bob, apart from which problems were picked. Same template and length for all ten; shuffled with a recorded seed. Made by Claude under Bob's temporary go-ahead.
+Rejected: (a), because the control would know what the scout found. (c), because quotes and links would mark every scouted card.
+Evidence: `evidence/measurements/2026-12-16-taste-test/`, answer key and scouting ledger in the project files under `taste-test/sealed/` until Bob has rated
+Follow-up: after Bob rates, move the answer key and scouting ledger into the same folder in this repo and write the result into BRIEF.md.
+
+## 2026-12-16: One profile for every run, written from the portfolio
+
+Area: data
+Compared: (a) a profile per run, written into each prompt; (b) one `profile.md` in this repo, read by the scout and any brainstorm, updated by every dismissal
+Chosen: (b), as the brief's first version already names it. Written from the portfolio's `content.js`, guesses marked. Made by Claude under Bob's temporary go-ahead.
+Rejected: (a), because runs would drift apart and a test between them would be unfair.
+Evidence: `profile.md`
+Follow-up: the portfolio lists seven works, including Shoji (released, free and open source, a measured result) and Job Hunter (running daily), where BRIEF.md's problem section names three concepts with no real users. That section should be corrected in the brief's own thread; it does not change the test.
+
 ## 2026-12-16: The brief is accepted for now, on Bob's temporary go-ahead
 
 Area: scope

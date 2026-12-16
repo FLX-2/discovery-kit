@@ -25,7 +25,7 @@ Already doing this job: Reddit pain finders and idea feeds (IdeaBrowser, Eureka 
 That bets drawn from public conversation and fitted to Bob are ones he rates above what a plain Claude brainstorm gives him. If they are not, the scout is an expensive brainstorm.
 
 Cheapest test: a blind taste test. One scouting pass done by hand with web search produces five framed bets; one plain brainstorm prompt with the same profile produces five more. Shuffled and unlabelled, Bob rates each "would I build this" from 1 to 5 and picks any he would take into the Product Kit. Costs him about 20 minutes. Proves relative quality once; does not prove the weekly loop holds up.
-Result: Untested. Waiting on Bob's ratings.
+Result: Untested. Ten bets ready to rate in `evidence/measurements/2026-12-16-taste-test/rating-sheet.md` (2026-12-16); waiting on Bob's ratings.
 
 Runner-up: the scout cannot reach its sources cheaply and within their terms. Measured 2026-12-16 from this project's cloud environment: reddit.com, hn.algolia.com and public.api.bsky.app were refused by the network policy; api.github.com answered. Reddit forbids commercial API use (that is what closed GummySearch). Handled by a spike: one scheduled cloud run against an allowed set of sources, measuring what it reached and how much of the Max plan's usage one run takes.
 
