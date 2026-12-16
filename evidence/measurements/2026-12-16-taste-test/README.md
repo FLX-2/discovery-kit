@@ -46,3 +46,12 @@ What it says about the bet: the riskiest assumption is not supported. As run, sc
 What Claude noticed afterwards (guesses, not tested):
 - The shared profile steered both arms to tools for designers ("Patterns: tools for designers and builders"). The works on Bob's portfolio that look the most finished, Milemark and the Kia K5 display, are not tools for designers.
 - His two live works, Shoji and Job Hunter, solve problems he has himself. None of the ten bets came from a problem he has himself, except Review Clock and Problem Ledger in part.
+
+## Bob's reason (2026-12-16, 21:46 UTC)
+
+"A bet that would stand out for me is hard to define - but sometimes ill see posts on linkedin and think "Wow, i wish i thought of that", im heavily invested in ai as thats the future. i wouldnt want to invest my time in something that will very soon be obsolete. Figma, for exmaple, is not here to stay."
+
+What this does to the brief (Claude's reading, for the brief's own thread to settle):
+- The brief bet that evidence of demand and reachable people were what Bob's search lacked. His reason is different: novelty and staying power.
+- Mining complaints looks backward. People complain about today's tools, so a pain scout is pulled toward the tools Bob expects to vanish. Six of the ten bets were Figma-based, and five of those six came from the scout.
+- A scout that fits him would look forward: what has just become possible with AI, and the ideas that drew the "wish I'd thought of that" reaction, rather than complaint threads.

@@ -30,11 +30,12 @@ What the user likes and dislikes for this product, in their words. These belong 
 
 Likes:
 
-- (none yet)
+- Ideas that make him think "Wow, i wish i thought of that", the kind he sees on LinkedIn; AI-native work, "as thats the future" (2026-12-16)
 
 Dislikes:
 
 - "generic, oversaturated product ideas with little evidence of actual demand" (2026-12-16)
+- Building on tools that may not last: "i wouldnt want to invest my time in something that will very soon be obsolete. Figma, for exmaple, is not here to stay." (2026-12-16)
 
 ---
 

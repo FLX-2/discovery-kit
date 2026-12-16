@@ -22,7 +22,7 @@ Read from Bob's portfolio (https://eli-dev.vercel.app, content.js, 2026-12-16) u
 | Juiced | Brand and storefront for a juice company | Concept |
 | Job Hunter | Agent that finds roles, scores them and tailors resumes, every line cited and fact-checked | Running on his PC since Nov 2026 |
 
-Patterns across the work: tools for designers and builders (True Contrast, Shoji), AI that must stay honest (Job Hunter's cited lines, Blueprint's "every claim shows its sets", Milemark's "never a score"), measured claims, strong visual craft (films, brands, motion).
+Patterns across the work (Claude's reading; taste test 1 suggests it steered too hard toward tools for designers): tools for designers and builders (True Contrast, Shoji), AI that must stay honest (Job Hunter's cited lines, Blueprint's "every claim shows its sets", Milemark's "never a score"), measured claims, strong visual craft (films, brands, motion).
 
 ## What a project has to give him
 
@@ -31,6 +31,11 @@ Patterns across the work: tools for designers and builders (True Contrast, Shoji
 - (guess) Buildable by one person in weeks, in his stack, cheaply: he runs on a Claude Max plan and avoids recurring costs.
 - His own frustration: AI brainstorming gives "generic, oversaturated product ideas with little evidence of actual demand or meaningful differentiation" (2026-12-16).
 
+## What stands out to him
+
+- "sometimes ill see posts on linkedin and think 'Wow, i wish i thought of that', im heavily invested in ai as thats the future. i wouldnt want to invest my time in something that will very soon be obsolete. Figma, for exmaple, is not here to stay." (2026-12-16)
+- So: AI-native work, betting on where building is going, with the "I wish I'd thought of that" reaction. Not fixes for today's tools.
+
 ## Turned down
 
-- (none yet)
+- 2026-12-16, all ten bets of taste test 1: "dont really love any of them. they dont particularly stand out to me". Six of the ten were Figma plugins or built on Figma ("Figma, for exmaple, is not here to stay").
