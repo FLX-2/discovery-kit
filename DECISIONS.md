@@ -41,6 +41,15 @@ Dislikes:
 
 <entries start here, newest first>
 
+## 2026-12-16: Bet A, Narrated hands, is handed off as a draft brief
+
+Area: scope
+Compared: (a) hand A off as a draft brief, nothing built; (b) build A as a product now; (c) keep A as a signal only
+Chosen: (a), Bob on a decision card, 2026-12-16 23:23 UTC. It is the scout's first real handoff, and tests that step before any weekly run exists.
+Rejected: (b), because "kind of cool" is interest, not a decision to spend weeks. (c), because the handoff is the one part of this product not yet tried.
+Evidence: `handoffs/narrated-hands/BRIEF.md`; `evidence/measurements/2026-12-16-taste-test-2/`
+Follow-up: the brief moves to its own repo, seeded from product-kit `spine/`, once Bob creates an empty repo (this project's GitHub access cannot create one). Whether Bob accepts or kills it there is the first reading of this product's measure.
+
 ## 2026-12-16: The bet moves from mining complaints to pairing new AI capabilities with Bob's taste
 
 Area: scope
