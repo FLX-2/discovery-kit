@@ -40,6 +40,15 @@ Dislikes:
 
 <entries start here, newest first>
 
+## 2026-12-16: The bet moves from mining complaints to pairing new AI capabilities with Bob's taste
+
+Area: scope
+Compared: (a) keep mining complaints, with a profile that steers away from designer tools; (b) a forward scout: dated capability shifts paired with situations Bob knows, kept only if they improve as models improve, tuned by a swipe file of posts he reacted to; (c) no scout at all: generate only from the swipe file; (d) stop the product
+Chosen: (b), taking the swipe file from (c). Taste test 1 took 0 of 10 bets, and Bob's reason points at novelty and staying power, not demand. Brief rewritten; this pull request carries it, and Bob accepts it by merging.
+Rejected: (a), because his reason ("something that will very soon be obsolete") is about direction, not steering: complaints describe today's tools, and five of the six Figma-based bets came from the scout. (c), because a swipe file alone gives no "why now", and both arms of test 1 already showed that generating from a profile misses. (d), because the failure was in what the bets aimed at, and the next test costs about 15 minutes.
+Evidence: `evidence/measurements/2026-12-16-taste-test/` (pull request 3); Bob, 2026-12-16 21:31 and 21:46 UTC
+Follow-up: taste test 2 when Bob's LinkedIn posts arrive. The scout's environment (pull request 2's entry) was chosen for complaint sources; the hosts that report capability shifts (release notes, changelogs) need a fresh look once test 2 passes. Supersedes the riskiest assumption in the entry "The brief is accepted for now".
+
 ## 2026-12-16: The brief is accepted for now, on Bob's temporary go-ahead
 
 Area: scope

@@ -16,6 +16,14 @@ Asked for: <what the owner had to ask for that the kit should have offered>
 
 <entries start here, newest first>
 
+## 2026-12-16: Reframe the bet after taste test 1
+
+Repeated: nothing.
+Generic: all ten bets, scouted and brainstormed. Framing a bet found "the problem behind the solution" in the portfolio, but the portfolio says what Bob built, not what excites him; his own words ("wish i thought of that", "not here to stay") did that in two messages.
+Missed: framing-a-bet's step 2 asks for one time the problem happened. Here the problem is a taste, and the better question was "show me an idea you wish you had had". The kit has nothing for a product whose user is the owner's own taste.
+Too much: nothing.
+Asked for: nothing.
+
 ## 2026-12-16: Frame the bet
 
 Repeated: nothing.
