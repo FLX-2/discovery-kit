@@ -48,7 +48,7 @@ Compared: (a) hand A off as a draft brief, nothing built; (b) build A as a produ
 Chosen: (a), Bob on a decision card, 2026-12-16 23:23 UTC. It is the scout's first real handoff, and tests that step before any weekly run exists.
 Rejected: (b), because "kind of cool" is interest, not a decision to spend weeks. (c), because the handoff is the one part of this product not yet tried.
 Evidence: `handoffs/narrated-hands/BRIEF.md`; `evidence/measurements/2026-12-16-taste-test-2/`
-Follow-up: the brief moves to its own repo, seeded from product-kit `spine/`, once Bob creates an empty repo (this project's GitHub access cannot create one). Whether Bob accepts or kills it there is the first reading of this product's measure.
+Follow-up: Bob created FLX-2/narrated-hands (private) the same day; this project's GitHub access cannot create repos. Seeded from product-kit `spine/`, brief in its pull request 1. Bob, on the scope: "we're just doing this for testing the discovery kit right? I dont want to muddy this project space up with a completely different product". No threads for it open here; if built, it gets its own project. Whether Bob accepts or kills it there is the first reading of this product's measure.
 
 ## 2026-12-16: The bet moves from mining complaints to pairing new AI capabilities with Bob's taste
 
