@@ -59,6 +59,25 @@ Rejected: (a), because his reason ("something that will very soon be obsolete") 
 Evidence: `evidence/measurements/2026-12-16-taste-test/` (pull request 3); Bob, 2026-12-16 21:31 and 21:46 UTC
 Follow-up: taste test 2 when Bob's LinkedIn posts arrive. The scout's environment (pull request 2's entry) was chosen for complaint sources; the hosts that report capability shifts (release notes, changelogs) need a fresh look once test 2 passes. Supersedes the riskiest assumption in the entry "The brief is accepted for now".
 
+## 2026-12-16: The scout gets its own environment that reads five public APIs directly
+
+Area: architecture
+Compared: (a) a dedicated "Discovery Kit" environment allowing a short list of source hosts, so quotes come from raw text; (b) keep the built-in environment and accept WebFetch's summarized quotes
+Chosen: (a). Bob, 2026-12-16 21:13Z, on the recommendation: "go with all your recomendations and continue". Hosts: hn.algolia.com, hacker-news.firebaseio.com (Hacker News), dev.to (Forem API), mastodon.social, public.api.bsky.app (Bluesky). Personal scope, package registries and MCP servers allowed, no variables, no secrets, no setup script.
+Rejected: (b) breaks the rule that evidence is quoted, not paraphrased. Left out of (a): reddit.com (bans commercial API use; WebFetch refuses it), api.stackexchange.com (WebFetch refuses it; its owner restricts data use by AI providers, and its API terms were not read), forum.figma.com (terms not found), lobste.rs (robots.txt disallows).
+Evidence: `evidence/measurements/2026-12-16-scheduled-run-spike.md`. Terms read 2026-12-16 through WebFetch (summaries): mastodon.social terms of service say "Anyone, or any computer, might access your Content via RSS aggregators and readers"; Bluesky's developer guidelines ban bulk actions that notify users and require deleting content when a user asks; the HN Search API page states no terms.
+Follow-up: the project still runs on the built-in environment until Bob selects "Discovery Kit" in Project settings, under Cloud environment. Then one more one-shot run measures raw reach from it. The evidence ledger must remove a quote when its author deletes it or asks (Bluesky guideline).
+Note, same day: the bet has since moved to capability shifts (entry above). These hosts were picked for complaints; what carries over is the environment itself, the raw-read pattern and the cost numbers. The host list gets redone for release notes and changelogs.
+
+## 2026-12-16: The spike ran once in the project's own locked-down environment, not the unrestricted Default one
+
+Area: architecture
+Compared: (a) the project's built-in environment (network limited to package registries and GitHub); (b) the account's "Default" environment (unrestricted network, holds secrets for other projects); (c) a new environment allowing a few source hosts
+Chosen: (a), on Bob's temporary go-ahead ("temporarily auto approve all decisions right now"). It is what a weekly run in this project gets today, and a run that reads untrusted web pages should not sit next to unrelated deploy and database tokens.
+Rejected: (b) would have measured reach that the real run should never have, with secrets exposed to whatever the pages say. (c) needs Bob to approve a prompt, and he is away.
+Evidence: `evidence/measurements/2026-12-16-scheduled-run-spike.md`
+Follow-up: the spike showed raw text reaches only GitHub here, and WebFetch's summaries cannot be quoted verbatim. Next choice for Bob: approve a dedicated "Discovery Kit" environment allowing a short list of sources whose terms permit it (candidates the run could read through WebFetch: hn.algolia.com, dev.to, mastodon.social), or accept summarized evidence and drop the verbatim rule. Recommendation: the dedicated environment, because verbatim quotes are what the brief says this product owns. The one-shot scheduled task is disabled and nothing recurring exists.
+
 ## 2026-12-16: The brief is accepted for now, on Bob's temporary go-ahead
 
 Area: scope
