@@ -47,7 +47,7 @@ Compared: waiting for Bob to read the brief, or accepting it and moving to the t
 Chosen: accepted provisionally. Bob wrote that he would be away and to "temporarily auto approve all decisions right now". The three open questions below stay open and can change the brief.
 Rejected: waiting, because the next step (the taste test) needs nothing from the brief that his answers would change before he rates.
 Evidence: `BRIEF.md`
-Follow-up: Bob reviews this entry and the two below when back. Open questions: (1) After Shoji and Job Hunter, what made finding the next project hard, in one real instance? (changes "The problem"; the case studies already say where each project came from) (2) Is "worth building" a strong concept, or a product with real users he can measure? (changes the bet and the measure) (3) Which communities and feeds does he actually read? (changes `sources.md`)
+Follow-up: 2026-12-16, after reading the summary of this brief, Bob wrote "go with all your recomendations and continue". The brief stands as written; merging this pull request is still his. Bob reviews this entry and the two below when back. Open questions: (1) After Shoji and Job Hunter, what made finding the next project hard, in one real instance? (changes "The problem"; the case studies already say where each project came from) (2) Is "worth building" a strong concept, or a product with real users he can measure? (changes the bet and the measure) (3) Which communities and feeds does he actually read? (changes `sources.md`)
 
 ## 2026-12-16: Discovery stops at a framed bet; the Product Kit does everything after
 
