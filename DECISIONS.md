@@ -30,17 +30,34 @@ What the user likes and dislikes for this product, in their words. These belong 
 
 Likes:
 
-- Ideas that make him think "Wow, i wish i thought of that", the kind he sees on LinkedIn; AI-native work, "as thats the future" (2026-12-16)
+- Posts that make him think "Wow, i wish i thought of that"; AI-native work, "as thats the future" (2026-12-16). Examples he sent are listed in `evidence/measurements/2026-12-16-taste-test-2/README.md`.
 
 Dislikes:
 
+- Ideas tied to a tool he expects to matter less by 2027-2028, such as Figma. Not a ban: "Its still a crucial part of everyones workflow its just, based on trends, i dont see it being particularly relevant in 2027-2028" (2026-12-16)
 - "generic, oversaturated product ideas with little evidence of actual demand" (2026-12-16)
-- Building on tools that may not last: "i wouldnt want to invest my time in something that will very soon be obsolete. Figma, for exmaple, is not here to stay." (2026-12-16)
-- Clarified the same day: Figma is not banned. "Its still a crucial part of everyones workflow its just, based on trends, i dont see it being particularly relevant in 2027-2028" (2026-12-16)
 
 ---
 
 <entries start here, newest first>
+
+## 2026-12-16: Bet A, Narrated hands, is handed off as a draft brief
+
+Area: scope
+Compared: (a) hand A off as a draft brief, nothing built; (b) build A as a product now; (c) keep A as a signal only
+Chosen: (a), Bob on a decision card, 2026-12-16 23:23 UTC. It is the scout's first real handoff, and tests that step before any weekly run exists.
+Rejected: (b), because "kind of cool" is interest, not a decision to spend weeks. (c), because the handoff is the one part of this product not yet tried.
+Evidence: `handoffs/narrated-hands/BRIEF.md`; `evidence/measurements/2026-12-16-taste-test-2/`
+Follow-up: Bob created FLX-2/narrated-hands (private) the same day; this project's GitHub access cannot create repos. Seeded from product-kit `spine/`, brief in its pull request 1. Bob, on the scope: "we're just doing this for testing the discovery kit right? I dont want to muddy this project space up with a completely different product". No threads for it open here; if built, it gets its own project. Whether Bob accepts or kills it there is the first reading of this product's measure.
+
+## 2026-12-16: The bet moves from mining complaints to pairing new AI capabilities with Bob's taste
+
+Area: scope
+Compared: (a) keep mining complaints, with a profile that steers away from designer tools; (b) a forward scout: dated capability shifts paired with situations Bob knows, kept only if they improve as models improve, tuned by a swipe file of posts he reacted to; (c) no scout at all: generate only from the swipe file; (d) stop the product
+Chosen: (b), taking the swipe file from (c). Taste test 1 took 0 of 10 bets, and Bob's reason points at novelty and staying power, not demand. Brief rewritten; this pull request carries it, and Bob accepts it by merging.
+Rejected: (a), because his reason ("something that will very soon be obsolete") is about direction, not steering: complaints describe today's tools, and five of the six Figma-based bets came from the scout. (c), because a swipe file alone gives no "why now", and both arms of test 1 already showed that generating from a profile misses. (d), because the failure was in what the bets aimed at, and the next test costs about 15 minutes.
+Evidence: `evidence/measurements/2026-12-16-taste-test/` (pull request 3); Bob, 2026-12-16 21:31 and 21:46 UTC
+Follow-up: taste test 2 when Bob's LinkedIn posts arrive. The scout's environment (pull request 2's entry) was chosen for complaint sources; the hosts that report capability shifts (release notes, changelogs) need a fresh look once test 2 passes. Supersedes the riskiest assumption in the entry "The brief is accepted for now".
 
 ## 2026-12-16: The taste test reads its result by a rule fixed before any rating
 
@@ -67,7 +84,7 @@ Compared: (a) a profile per run, written into each prompt; (b) one `profile.md` 
 Chosen: (b), as the brief's first version already names it. Written from the portfolio's `content.js`, guesses marked. Made by Claude under Bob's temporary go-ahead.
 Rejected: (a), because runs would drift apart and a test between them would be unfair.
 Evidence: `profile.md`
-Follow-up: the portfolio lists seven works, including Shoji (released, free and open source, a measured result) and Job Hunter (running daily), where BRIEF.md's problem section names three concepts with no real users. That section should be corrected in the brief's own thread; it does not change the test.
+Follow-up: the portfolio lists seven works, including Shoji (released, free and open source, a measured result) and Job Hunter (running daily), where BRIEF.md's problem section names three concepts with no real users. Corrected in the brief's second framing (on main, 2026-12-16).
 
 ## 2026-12-16: The brief is accepted for now, on Bob's temporary go-ahead
 
@@ -76,7 +93,7 @@ Compared: waiting for Bob to read the brief, or accepting it and moving to the t
 Chosen: accepted provisionally. Bob wrote that he would be away and to "temporarily auto approve all decisions right now". The three open questions below stay open and can change the brief.
 Rejected: waiting, because the next step (the taste test) needs nothing from the brief that his answers would change before he rates.
 Evidence: `BRIEF.md`
-Follow-up: Bob reviews this entry and the two below when back. Open questions: (1) Where did Milemark, Kia K5 and True Contrast come from, and what went wrong finding them? (changes "The problem") (2) Is "worth building" a strong concept, or a product with real users he can measure? (changes the bet and the measure) (3) Which communities and feeds does he actually read? (changes `sources.md`)
+Follow-up: 2026-12-16, after reading the summary of this brief, Bob wrote "go with all your recomendations and continue". The brief stands as written; merging this pull request is still his. Bob reviews this entry and the two below when back. Open questions: (1) After Shoji and Job Hunter, what made finding the next project hard, in one real instance? (changes "The problem"; the case studies already say where each project came from) (2) Is "worth building" a strong concept, or a product with real users he can measure? (changes the bet and the measure) (3) Which communities and feeds does he actually read? (changes `sources.md`)
 
 ## 2026-12-16: Discovery stops at a framed bet; the Product Kit does everything after
 
