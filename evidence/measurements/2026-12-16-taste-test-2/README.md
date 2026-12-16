@@ -1,7 +1,7 @@
 # Taste test 2: five bets made the new way
 
 Tests the riskiest assumption in `BRIEF.md` (second framing): that an idea which earns "wish I'd thought of that" can be produced to order.
-Run 2026-12-16. Pass: Bob takes at least one bet into the Product Kit. Result: waiting on Bob.
+Run 2026-12-16. Pass: Bob takes at least one bet into the Product Kit. Result (2026-12-16, 23:19 UTC): one of five drew interest. Bob: "\"A\" actually seems kind of cool". Not yet taken into the Product Kit, so the pass line is not met yet; it is the first bet from either test he responded to at all.
 
 No control arm this time. Both arms of test 1 missed, so the question is whether the new way can hit at all, not whether it beats a brainstorm.
 
