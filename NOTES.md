@@ -22,7 +22,8 @@ Repeated: nothing.
 Generic: the run's evidence came out as Figma grumbling on Hacker News, the obvious complaint anyone would guess. Thin reach produces generic findings; it is a source problem, not a prompt problem.
 Missed: a scheduled run in a project opens its own thread and reports there, so the coordinator took it for another session's work and nearly had it duplicated. The plan meter is account-wide and rounded to 0.01, so one run's cost cannot be read from it; the session's token record can.
 Too much: nothing.
-Asked for: nothing new; Bob's temporary waiver still applied.
+Asked for: nothing new; Bob's temporary waiver still applied. Bob approved the dedicated environment ("go with all your recomendations and continue") and switched the project to it himself; only he can.
+Too much (second run): 4 of 15 requests lost to an unencoded `>` in an HN filter, and raw JSON made context 2.7 times larger. The weekly run needs a small fetch script, not hand-built URLs.
 
 ## 2026-12-16: Frame the bet
 
