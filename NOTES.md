@@ -20,6 +20,6 @@ Asked for: <what the owner had to ask for that the kit should have offered>
 
 Repeated: nothing.
 Generic: the first reading of the idea was "an autonomous idea generator", which is what IdeaBrowser and a dozen Reddit pain finders already are. What made it Bob's own came from his portfolio: every case study is a concept with no real users, so the bet became evidence and reachable people, not more ideas.
-Missed: the portfolio is rendered in the browser; a plain fetch saw an empty page, and the cloud environment's network refused it. Read through the built-in browser.
+Missed: the portfolio is rendered in the browser; a plain fetch saw an empty page, and the cloud environment's network refused it. Read through the built-in browser, but only the home page's three featured cases: the other four sit behind an "All work" dialog, and the first brief said all his work was unused concepts. The taste-test thread caught it; the brief was corrected from all seven case pages.
 Too much: nothing.
 Asked for: Bob waived check-ins while away ("temporarily auto approve all decisions"). The kit has the merge-without-waiting line for this, but nothing for decisions; the brief was accepted provisionally and the open questions kept in the ledger.

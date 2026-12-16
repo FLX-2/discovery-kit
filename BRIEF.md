@@ -5,7 +5,7 @@ Last changed: 2026-12-16
 
 ## The problem
 
-Bob, a product and design engineer, struggles to find problems worth building, and AI brainstorming hands him generic, crowded ideas with no evidence of demand (his words, 2026-12-16). What his portfolio shows (read 2026-12-16): all three case studies (Milemark, Kia K5 display, True Contrast) are independent concepts with no real users, while his own process ends in "Measure" and his About page says he is "learning to measure what I build". (guess) So what is missing is not ideas. It is evidence that real people have the problem, and people he can actually reach to build for and measure. No single time the search went wrong has been described yet, so this section is an assumption.
+Bob, a product and design engineer, struggles to find problems worth building, and AI brainstorming hands him generic, crowded ideas with no evidence of demand (his words, 2026-12-16). His portfolio (read in full 2026-12-16) lists seven 2026 projects. Four reached real use: Shoji (open-source desktop app, released 2026-11-02), Blueprint (live web app with a public demo), Job Hunter (his own agent, running every four hours) and True Contrast (in Figma Community review). Three are concepts never tried with people: Milemark, Kia K5 display, Juiced. Five of the seven started from his own friction: he lifts, he pays for AI coding, he built his site, he is job hunting, he rented the car. No case study publishes a number from other people's use; each ends with "Next, I'd test it with..." (guess) So what is missing is not ideas or shipping. It is problems beyond his own life, with evidence that others have them and people he can reach to measure. No single time the search went wrong has been described yet, so this section is still an assumption.
 
 ## Who it is for
 
@@ -14,11 +14,11 @@ Bob, a product and design engineer, struggles to find problems worth building, a
 
 ## The bet
 
-If a weekly scout keeps a ledger of what people in Bob's field complain about (their own words, with links) and only brings him a problem once several different people have it and he can reach them, then within six weeks of weekly runs Bob will approve at least one bet into the Product Kit that he says he would not have found himself, because evidence and reachability, not the number of ideas, are what his case studies lack.
+If a weekly scout keeps a ledger of what people in Bob's field complain about (their own words, with links) and only brings him a problem once several different people have it and he can reach them, then within six weeks of weekly runs Bob will approve at least one bet into the Product Kit that he says he would not have found himself, because his own friction is where his ideas come from now, and what his case studies lack is other people who have the problem and can be measured.
 
 Also honest: it is for his own use and to show what he can do. It is meant to become a flagship case study, so its own evidence trail is part of the product.
 
-Already doing this job: Reddit pain finders and idea feeds (IdeaBrowser, Eureka Database, Painbase and others on Product Hunt). They serve founders looking for markets: they rank by demand and market size, not by fit with one person's work or by whether he can reach the people. GummySearch, the best known, closed on 2025-11-30 to comply with Reddit's ban on commercial API use. None hands over a framed bet.
+Already doing this job: Reddit pain finders and idea feeds (IdeaBrowser, Eureka Database, Painbase and others on Product Hunt). They serve founders looking for markets: they rank by demand and market size, not by fit with one person's work or by whether he can reach the people. GummySearch, the best known, closed on 2025-11-30 to comply with Reddit's ban on commercial API use. None hands over a framed bet. Closest in Bob's own work: Job Hunter, an always-on agent that narrows thousands of postings to a short queue he approves, checking every line against his facts. The scout reuses its shape (scheduled runs, an approval queue, nothing claimed without a source); its case study has to say what is new beyond that.
 
 ## The riskiest assumption
 
@@ -28,6 +28,8 @@ Cheapest test: a blind taste test. One scouting pass done by hand with web searc
 Result: Untested. Waiting on Bob's ratings.
 
 Runner-up: the scout cannot reach its sources cheaply and within their terms. Measured 2026-12-16 from this project's cloud environment: reddit.com, hn.algolia.com and public.api.bsky.app were refused by the network policy; api.github.com answered. Reddit forbids commercial API use (that is what closed GummySearch). Handled by a spike: one scheduled cloud run against an allowed set of sources, measuring what it reached and how much of the Max plan's usage one run takes.
+
+Third: that Bob builds someone else's problem with the care he gives his own. Every shipped project so far was his own itch. Accepted for now; the taste test shows it partly, since he rates the bets himself.
 
 ## How we will know
 
