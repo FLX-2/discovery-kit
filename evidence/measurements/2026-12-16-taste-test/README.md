@@ -1,12 +1,12 @@
 # Taste test 1: scouted bets against a plain brainstorm
 
 Tests the riskiest assumption in `BRIEF.md`: that bets drawn from public conversation and fitted to Bob are ones he rates above what a plain Claude brainstorm gives him.
-Run 2026-12-16. Result: **waiting on Bob's ratings.**
+Run 2026-12-16. Result (2026-12-16, 21:31 UTC): **no bet from either method stood out.** Bob: "looked through the bets, dont really love any of them. they dont particularly stand out to me". No numbers were given.
 
 ## Files
 
 - `rating-sheet.md`: the ten bets, shuffled, unlabelled. Bob rates these first.
-- `answer-key.md` and `scouting-ledger.md`: which method made each bet, and the evidence behind the scouted ones. Kept out of this repo, in the project files under `taste-test/sealed/`, until Bob has rated, so the pull request does not reveal them. Added here afterwards.
+- `answer-key.md` and `scouting-ledger.md`: which method made each bet, and the evidence behind the scouted ones. Kept out of the repo until Bob had looked at the bets.
 - `../../../profile.md`: the one profile both methods worked from.
 
 ## Method
@@ -34,3 +34,15 @@ Five against five, rated once by one person, cannot show a small difference. It 
 - The scouted arm was helped by the brief's own framing (evidence, reachable people); the brainstorm arm saw that only through the profile's guesses.
 - Quotes came through a fetcher that relays the page through a model, and were not checked against the raw pages: the cloud network refuses forum.figma.com and most community sites. Reddit, Hacker News, Bluesky, LinkedIn and Discord were not read at all.
 - Bob's own communities (open question 3 in DECISIONS.md) are unknown, so the scout looked where Claude guessed.
+
+## Result
+
+Bob looked at all ten and took none into the Product Kit: "looked through the bets, dont really love any of them. they dont particularly stand out to me" (2026-12-16). No ratings were given, so the means are empty.
+
+Read by the rule: picks were 0 scouted, 0 brainstorm. The scout did not come out ahead. The rule's second half (mean rating) could not be read.
+
+What it says about the bet: the riskiest assumption is not supported. As run, scouting public conversation made bets no more wanted than a brainstorm's. It also shows something the test was not built for: neither method made a bet Bob wants, so the gap may sit upstream of the method, in what the profile tells both arms to look for.
+
+What Claude noticed afterwards (guesses, not tested):
+- The shared profile steered both arms to tools for designers ("Patterns: tools for designers and builders"). The works on Bob's portfolio that look the most finished, Milemark and the Kia K5 display, are not tools for designers.
+- His two live works, Shoji and Job Hunter, solve problems he has himself. None of the ten bets came from a problem he has himself, except Review Clock and Problem Ledger in part.
